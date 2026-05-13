@@ -82,8 +82,7 @@
                         <div class="text-center">
                             <div class="rounded-circle bg-danger d-flex justify-content-center align-items-center"
                                 style="width: 70px; height: 70px;">
-                                <a href="" style="width: 30px;"><i
-                                        class="fa-solid fa-tower-broadcast"></i></a>
+                                <a href="" style="width: 30px;"><i class="fa-solid fa-tower-broadcast"></i></a>
                             </div>
                             <p class="fw-bold mt-2 mb-0">CABLES</p>
                             <small class="text-muted">17 products</small>
